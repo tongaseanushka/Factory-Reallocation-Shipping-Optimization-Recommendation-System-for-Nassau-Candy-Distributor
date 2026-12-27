@@ -1,0 +1,30 @@
+# Raw customer-level data and row-level order keys (never commit)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/orders.parquet
+
+# Python / build / test caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

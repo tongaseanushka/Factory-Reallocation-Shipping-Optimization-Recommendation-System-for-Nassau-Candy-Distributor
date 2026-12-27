@@ -1,0 +1,55 @@
+# Nassau Candy Scenario Engine Assumptions (Placeholder Defaults)
+# Every output using transit speed, freight rate, or cost index is an ESTIMATE.
+
+miles_per_day: 500.0
+miles_per_day_range: [300.0, 800.0]
+
+freight_rate_usd_per_unit_mile: 0.0001
+freight_rate_range: [0.0, 0.0005]
+
+factory_cost_index:
+  LON: 1.0
+  WCK: 1.0
+  SGS: 1.0
+  SEC: 1.0
+  OTH: 1.0
+factory_cost_index_range: [0.8, 1.2]
+
+capacity_cap_multiple: 1.5
+capacity_cap_range: [1.0, null]
+
+switching_cost_usd: 0.0
+min_support_lines: 30
+
+# Compatibility matrix: defaults to divisions currently produced by each factory in CSV
+compatibility:
+  LON:
+    Chocolate: true
+    Sugar: false
+    Other: false
+  WCK:
+    Chocolate: true
+    Sugar: false
+    Other: false
+  SGS:
+    Chocolate: false
+    Sugar: true
+    Other: false
+  SEC:
+    Chocolate: false
+    Sugar: true
+    Other: true
+  OTH:
+    Chocolate: false
+    Sugar: true
+    Other: true
+
+# Sensitivity grid points
+sensitivity_grid:
+  miles_per_day: [300.0, 500.0, 800.0]
+  freight_rate_usd_per_unit_mile: [0.0, 0.0001, 0.0003, 0.0005]
+  candidate_cost_index: [0.8, 0.9, 1.0, 1.1, 1.2]
+
+# Business validation status flags
+capability_verified: false
+transit_assumption_validated: false
