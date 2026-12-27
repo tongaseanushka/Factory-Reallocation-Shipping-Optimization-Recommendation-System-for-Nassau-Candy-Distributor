@@ -1,0 +1,16 @@
+product_id,name,division,current_factory_id
+CHO-NUT-13000,Wonka Bar - Nutty Crunch Surprise,Chocolate,LON
+CHO-FUD-51000,Wonka Bar - Fudge Mallows,Chocolate,LON
+CHO-SCR-58000,Wonka Bar -Scrumdiddlyumptious,Chocolate,LON
+CHO-MIL-31000,Wonka Bar - Milk Chocolate,Chocolate,WCK
+CHO-TRI-54000,Wonka Bar - Triple Dazzle Caramel,Chocolate,WCK
+SUG-LAF-25000,Laffy Taffy,Sugar,SGS
+SUG-SWE-91000,SweeTARTS,Sugar,SGS
+SUG-NER-92000,Nerds,Sugar,SGS
+SUG-FUN-75000,Fun Dip,Sugar,SGS
+OTH-FIZ-56000,Fizzy Lifting Drinks,Sugar,SGS
+SUG-EVE-47000,Everlasting Gobstopper,Sugar,SEC
+OTH-LIC-15000,Lickable Wallpaper,Other,SEC
+OTH-GUM-21000,Wonka Gum,Other,SEC
+SUG-HAI-55000,Hair Toffee,Sugar,OTH
+OTH-KAZ-38000,Kazookles,Other,OTH

@@ -1,0 +1,106 @@
+{
+  "target": "lead_days",
+  "features": [
+    "ship_mode",
+    "region",
+    "product_id",
+    "current_factory_id",
+    "distance_mi"
+  ],
+  "cv_scheme": "5-fold GroupKFold on order_id",
+  "time_holdout_split": {
+    "train_years": [
+      2021,
+      2022,
+      2023
+    ],
+    "test_years": [
+      2024
+    ],
+    "train_rows": 6815,
+    "test_rows": 3379
+  },
+  "cv_metrics": {
+    "ship_mode_mean": {
+      "mae": 0.8035,
+      "rmse": 0.9967,
+      "r2": 0.6734
+    },
+    "linear_regression": {
+      "mae": 0.8098,
+      "rmse": 0.9988,
+      "r2": 0.672
+    },
+    "random_forest": {
+      "mae": 0.8265,
+      "rmse": 1.0159,
+      "r2": 0.6607
+    },
+    "gradient_boosting": {
+      "mae": 0.8112,
+      "rmse": 0.9956,
+      "r2": 0.6741
+    }
+  },
+  "time_holdout_metrics": {
+    "ship_mode_mean": {
+      "mae": 0.8221,
+      "rmse": 1.0071,
+      "r2": 0.68
+    },
+    "linear_regression": {
+      "mae": 0.827,
+      "rmse": 1.0093,
+      "r2": 0.6786
+    },
+    "random_forest": {
+      "mae": 0.842,
+      "rmse": 1.0233,
+      "r2": 0.6696
+    },
+    "gradient_boosting": {
+      "mae": 0.8316,
+      "rmse": 1.0095,
+      "r2": 0.6785
+    }
+  },
+  "feature_importance_holdout_gb": [
+    {
+      "feature": "ship_mode",
+      "rmse_increase_mean": 1.27556,
+      "rmse_increase_std": 0.01356
+    },
+    {
+      "feature": "distance_mi",
+      "rmse_increase_mean": 0.00459,
+      "rmse_increase_std": 0.00197
+    },
+    {
+      "feature": "region",
+      "rmse_increase_mean": 0.00181,
+      "rmse_increase_std": 0.0004
+    },
+    {
+      "feature": "product_id",
+      "rmse_increase_mean": 0.00026,
+      "rmse_increase_std": 0.00054
+    },
+    {
+      "feature": "current_factory_id",
+      "rmse_increase_mean": -1e-05,
+      "rmse_increase_std": 0.00014
+    }
+  ],
+  "distance_delay_pearson_r": 0.006382,
+  "selection_tolerance_rmse": 0.02,
+  "best_cv_rmse": 0.9956,
+  "selected_model": "ship_mode_mean",
+  "selection_rationale": "Selected 'ship_mode_mean' because its 5-fold GroupKFold RMSE (0.9967 days) is within 0.02 days of the lowest-RMSE candidate (0.9956 days). Extra features (region, product_id, current_factory_id, distance_mi) add negligible predictive signal over ship_mode alone.",
+  "ship_mode_baselines_full": {
+    "First Class": 2.182171,
+    "Same Day": 0.043876,
+    "Second Class": 3.237494,
+    "Standard Class": 4.996405
+  },
+  "global_mean_full": 3.96184
+}
